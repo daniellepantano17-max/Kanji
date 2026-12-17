@@ -1,0 +1,15 @@
+{
+  "name": "私の漢字蔵",
+  "short_name": "漢字蔵",
+  "start_url": "./?abrir=1",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1F3557",
+  "theme_color": "#1F3557",
+  "icons": [
+    { "src": "kura-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "kura-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "kura-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "kura-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
