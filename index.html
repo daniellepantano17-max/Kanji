@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漢字蔵</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icono-192.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icono-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#E63B2E">
+<script>
+  // Al abrir desde la pantalla de inicio, salta directo a la app.
+  var APP = "https://claude.ai/artifact/AC4SkroRiaswxiWs5sKTzk";
+  if (location.search.indexOf("abrir=1") !== -1 ||
+      window.matchMedia("(display-mode: standalone)").matches) {
+    location.replace(APP);
+  }
+</script>
+<style>
+  body{margin:0;font-family:system-ui,sans-serif;background:#1d1b3a;color:#fff;
+       display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:100vh;text-align:center;padding:24px;box-sizing:border-box}
+  img{width:120px;height:120px;border-radius:28%}
+  a.btn{display:inline-block;margin-top:24px;padding:14px 28px;background:#E63B2E;color:#fff;border-radius:12px;text-decoration:none;font-size:18px}
+  p{max-width:340px;line-height:1.5;opacity:.85}
+</style>
+</head>
+<body>
+  <img src="icono-512.png" alt="">
+  <h1>私の漢字蔵</h1>
+  <p>Para crear el acceso directo: menú ⋮ del navegador → «Añadir a pantalla de inicio» (o «Instalar»).</p>
+  <a class="btn" href="https://claude.ai/artifact/AC4SkroRiaswxiWs5sKTzk">Abrir la app</a>
+</body>
+</html>
